@@ -1,0 +1,1 @@
+#Data til selve opgavebesvarelser. Ting som rigtig svar, hints, osv her her.
